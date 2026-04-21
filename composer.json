@@ -2,7 +2,7 @@
     "name": "afea/filament-blog",
     "description": "Blog module for the Afea Filament CMS package ecosystem: blog posts, categories, tags with SEO, media and polymorphic forms.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "keywords": [
         "afea",
         "laravel",
